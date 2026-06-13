@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- TOP ROW: Queue number + Status badge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvAdminOrderQueue"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Queue #1"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A2E"/>
+
+            <TextView
+                android:id="@+id/tvAdminOrderStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PENDING"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:background="@drawable/bg_status_badge"/>
+        </LinearLayout>
+
+        <!-- Customer name + Order time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tvAdminOrderUser"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Customer"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <TextView
+                android:id="@+id/tvAdminOrderTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12:00 PM"
+                android:textSize="12sp"
+                android:textColor="#888888"/>
+        </LinearLayout>
+
+        <!-- ✅ Payment method row — CORRECT POSITION -->
+        <TextView
+            android:id="@+id/tvAdminPaymentMethod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💳 Payment: --"
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0F0F0"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Items ordered -->
+        <TextView
+            android:id="@+id/tvAdminOrderItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Item list here"
+            android:textSize="13sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Amount + Wait Time row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/tvAdminOrderAmount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="₹ 0.00"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#E65C00"/>
+
+            <TextView
+                android:id="@+id/tvAdminWaitTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⏱ Wait: 0 min"
+                android:textSize="12sp"
+                android:textColor="#1A3A6E"
+                android:background="@drawable/bg_wait_chip"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"/>
+        </LinearLayout>
+
+        <!-- People ahead -->
+        <TextView
+            android:id="@+id/tvPeopleAhead"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👥 0 people ahead"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- ACTION BUTTON -->
+        <Button
+            android:id="@+id/btnAdminOrderAction"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="▶ Start Preparing"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#FF9800"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

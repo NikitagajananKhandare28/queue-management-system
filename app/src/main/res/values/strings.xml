@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Restaurant Order</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="update">Update</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up">Sign Up</string>
+
+    <!-- Home -->
+    <string name="welcome">Welcome</string>
+    <string name="search_food">Search for food…</string>
+    <string name="categories">Categories</string>
+    <string name="all">All</string>
+    <string name="cart">Cart</string>
+    <string name="profile">Profile</string>
+    <string name="orders">Orders</string>
+
+    <!-- Food -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="price">Price</string>
+    <string name="prep_time">Prep Time</string>
+    <string name="rating">Rating</string>
+    <string name="reviews">Reviews</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="in_stock">In Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="veg">Veg</string>
+    <string name="non_veg">Non-Veg</string>
+
+    <!-- Cart -->
+    <string name="your_cart">Your Cart</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax">Tax (5%)</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to Checkout</string>
+    <string name="item">Item</string>
+    <string name="items">Items</string>
+
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="order_type">Order Type</string>
+    <string name="dine_in">Dine In</string>
+    <string name="takeaway">Takeaway</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="proceed_to_payment">Proceed to Payment</string>
+
+    <!-- Payment -->
+    <string name="payment">Payment</string>
+    <string name="select_payment_method">Select Payment Method</string>
+    <string name="credit_card">Credit Card</string>
+    <string name="debit_card">Debit Card</string>
+    <string name="upi">UPI</string>
+    <string name="qr_code">QR Code</string>
+    <string name="cash_on_counter">Cash on Counter</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="card_number">Card Number</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="cvv">CVV</string>
+    <string name="upi_id">UPI ID</string>
+
+    <!-- Order -->
+    <string name="order_placed">Order Placed Successfully!</string>
+    <string name="order_id">Order ID</string>
+    <string name="order_status">Order Status</string>
+    <string name="order_preparing">Your order is being prepared</string>
+    <string name="queue_number">Queue Number</string>
+    <string name="people_ahead">People Ahead</string>
+    <string name="estimated_time">Estimated Time</string>
+    <string name="order_ready">Order Ready!</string>
+    <string name="order_history">Order History</string>
+    <string name="view_queue">View Queue Status</string>
+
+    <!-- Status -->
+    <string name="placed">Placed</string>
+    <string name="preparing">Preparing</string>
+    <string name="ready">Ready</string>
+    <string name="completed">Completed</string>
+    <string name="cancelled">Cancelled</string>
+
+    <!-- Errors -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_invalid_phone">Please enter a valid phone number</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_required_field">This field is required</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_registration_failed">Registration failed. Please try again.</string>
+
+    <!-- Success -->
+    <string name="success_login">Login successful!</string>
+    <string name="success_registration">Registration successful!</string>
+    <string name="success_added_to_cart">Added to cart</string>
+    <string name="success_order_placed">Order placed successfully!</string>
+
+    <!-- Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="my_orders">My Orders</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="help">Help</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="manage_orders">Manage Orders</string>
+    <string name="manage_menu">Manage Menu</string>
+    <string name="analytics">Analytics</string>
+    <string name="today_orders">Today\'s Orders</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="active_orders">Active Orders</string>
+
+    <string name="hello_user">Hello, User 👋</string>
+    <string name="choose_meal">Choose your meal 🍽️</string>
+    <string name="search_hint">Search for food...</string>
+    <string name="current_queue">Current Queue</string>
+    <string name="see_all">See All</string>
+</resources>

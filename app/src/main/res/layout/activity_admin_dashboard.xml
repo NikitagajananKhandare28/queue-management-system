@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_admin_dashboard.xml  — UPDATED
+    Place in: app/src/main/res/layout/activity_admin_dashboard.xml
+    Used by: AdminDashboardActivity.java
+-->
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <!-- ── ADMIN NAVIGATION SECTION ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADMIN NAVIGATION"
+            android:textSize="11sp"
+            android:textColor="#888888"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="6dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <Button
+                    android:id="@+id/btnNavAddFood"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="➕  Add New Food Item"
+                    android:backgroundTint="#E65C00"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"/>
+                <Button
+                    android:id="@+id/btnNavManageFood"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="🍔  Manage Food Items"
+                    android:backgroundTint="#1A3A6E"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+                <Button
+                    android:id="@+id/btnNavProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="👨‍💼  Admin Profile &amp; Stats"
+                    android:backgroundTint="#2E7D32"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── QUEUE MANAGEMENT SECTION ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QUEUE MANAGEMENT"
+            android:textSize="11sp"
+            android:textColor="#888888"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="6dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Live queue count -->
+                <TextView
+                    android:id="@+id/tvAdminQueueCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Loading queue..."
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#E65C00"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Avg time row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="8dp">
+
+                    <EditText
+                        android:id="@+id/etAvgTime"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:hint="Avg mins per order"
+                        android:inputType="number"
+                        android:padding="10dp"
+                        android:background="@android:drawable/edit_text"/>
+
+                    <Button
+                        android:id="@+id/btnSaveAvgTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="Save"
+                        android:backgroundTint="#E65C00"
+                        android:textColor="#FFFFFF"
+                        android:layout_marginStart="8dp"/>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvCurrentAvgTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Current: -- min/order"
+                    android:textSize="12sp"
+                    android:textColor="#888888"
+                    android:layout_marginBottom="12dp"/>
+
+                <Button
+                    android:id="@+id/btnClearQueue"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Mark All as Completed"
+                    android:backgroundTint="#1A3A6E"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── LIVE ORDERS SECTION ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LIVE ORDERS"
+            android:textSize="11sp"
+            android:textColor="#888888"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="6dp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Empty state shown when no orders -->
+        <TextView
+            android:id="@+id/tvNoOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No active orders right now"
+            android:textSize="14sp"
+            android:textColor="#AAAAAA"
+            android:gravity="center"
+            android:padding="24dp"
+            android:visibility="gone"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvAdminOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

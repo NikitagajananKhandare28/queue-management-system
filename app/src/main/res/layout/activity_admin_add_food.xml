@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_admin_add_food.xml  — NEW FILE
+    Place in: app/src/main/res/layout/activity_admin_add_food.xml
+    Used by: AdminAddFoodActivity.java
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Food Item"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E65C00"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Food Name *"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price (₹) *"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodImageUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Image URL (from Firebase Storage)"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category (e.g. Burgers, Pizza)"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etAdminFoodRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Rating (e.g. 4.5)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:drawable/edit_text"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Available"
+                android:textSize="14sp"
+                android:textColor="#1A1A2E"/>
+
+            <Switch
+                android:id="@+id/switchAdminAddAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔥 Mark as Popular / Bestseller"
+                android:textSize="14sp"
+                android:textColor="#1A1A2E"/>
+
+            <Switch
+                android:id="@+id/switchAdminAddBestseller"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="false"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAdminSaveFood"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Save Food Item"
+            android:backgroundTint="#E65C00"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

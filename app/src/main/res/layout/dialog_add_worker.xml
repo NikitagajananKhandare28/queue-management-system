@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etWorkerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Worker Name *"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/etWorkerRole"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Role (e.g. Chef, Cashier) *"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/etWorkerPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <Spinner
+        android:id="@+id/spWorkerShift"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/etWorkerStartTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Start Time (e.g. 6:00 AM)"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/etWorkerEndTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="End Time (e.g. 2:00 PM)"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+</LinearLayout>
